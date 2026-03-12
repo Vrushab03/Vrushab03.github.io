@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vrushab Hemgire | Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* CSS Styles */
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #0f172a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --card-bg: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 30px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        #home {
+            align-items: flex-start;
+        }
+
+        .hero-text h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        } /*  */
+
+        .hero-text h3 {
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        } /*  */
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Skills Tags */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background: rgba(37, 99, 235, 0.2);
+            color: var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Projects */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .project-tech {
+            margin-top: 15px;
+            color: var(--primary-color);
+            font-size: 0.9rem;
+        }
+
+        .project-links {
+            margin-top: 20px;
+        }
+
+        .project-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .project-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Contact */
+        .contact-info {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--primary-color);
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .hero-text h1 { font-size: 3rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo">VH.</a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="hero-text">
+            <p style="color: var(--primary-color);">Hi, my name is</p>
+            <h1>Vrushab Hemgire.</h1> <h3>Information Science & Engineering</h3> <p style="max-width: 600px; color: var(--text-muted);">
+                I am a software engineer passionate about building responsive web applications, robust backend architectures, and AI-powered tools. 
+            </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="grid-2">
+            <div>
+                <h3>Education</h3>
+                <div class="card" style="margin-top: 20px;">
+                    <h4>Bachelor of Information Science (CGPA: 6.5)</h4> <p style="color: var(--text-muted);">Basaveshwar Engineering College, Bagalkot | 2021-25</p> <br>
+                    <h4>Pre-University (70%)</h4> <p style="color: var(--text-muted);">Konnur P U College | 2019-21</p> </div>
+
+                <h3 style="margin-top: 40px;">Experience</h3>
+                <div class="card" style="margin-top: 20px;">
+                    <h4>Sagarsoft Pvt Ltd</h4> <p style="color: var(--text-muted);">Feb 2025 - Jun 2025</p> <p>Built ReactJS applications with reusable components, boosting UI performance.</p> <br>
+                    <h4>Satyukt Analytical Pvt Ltd</h4> <p style="color: var(--text-muted);">Mar 2023 - Apr 2023</p> <p>Learned Java/OOP concepts and completed 10+ practice projects focusing on code structure.</p> </div>
+            </div>
+
+            <div>
+                <h3>Technical Skills</h3> <div class="skills-container" style="margin-top: 20px;">
+                    <span class="skill-tag">HTML & CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">MySQL / PostgreSQL</span>
+                    <span class="skill-tag">Firebase Cloud</span>
+                    <span class="skill-tag">Kotlin</span>
+                    <span class="skill-tag">AI & LLM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+            
+            <div class="card project-card">
+                <i class="fa-solid fa-briefcase fa-2x" style="color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h3>Bank of Baroda Recruitment System</h3>
+                <p style="color: var(--text-muted);">A modern Employee Recruitment System interface providing a clean and responsive UI to streamline the recruitment process. Allows users to view job listings and manage candidate information efficiently.</p>
+                <div class="project-tech">HTML | CSS | JavaScript | ReactJS</div>
+                <div class="project-links">
+                    <a href="https://github.com/Vrushab03/bobfrontend" target="_blank"><i class="fa-brands fa-github"></i> View Code</a>
+                </div>
+            </div>
+
+            <div class="card project-card">
+                <i class="fa-solid fa-gem fa-2x" style="color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h3>JJ Jewellers (jewellery.shop)</h3>
+                <p style="color: var(--text-muted);">A Django-based product catalog web application to manage and display jewellery products. Features a clean backend architecture, database modeling, and a REST-ready API structure.</p>
+                <div class="project-tech">Python | Django | PostgreSQL</div>
+                <div class="project-links">
+                    <a href="https://github.com/Vrushab03/jewellery.shop" target="_blank"><i class="fa-brands fa-github"></i> View Code</a>
+                </div>
+            </div>
+
+            <div class="card project-card">
+                <i class="fa-solid fa-robot fa-2x" style="color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h3>PDF-Analyser-Chatbot</h3>
+                <p style="color: var(--text-muted);">An AI-powered Question-Answering Chatbot built using FastAPI and Groq LLM. It extracts text from PDFs, stores embeddings in ChromaDB, and intelligently retrieves content to generate context-aware answers.</p>
+                <div class="project-tech">Python | HTML | CSS | LLM</div>
+                <div class="project-links">
+                    <a href="https://github.com/Vrushab03/PDF-Analyser-Chatbottt" target="_blank"><i class="fa-brands fa-github"></i> View Code</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="card" style="text-align: center; padding: 50px;">
+            <p style="color: var(--text-muted); margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                I'm currently looking for new opportunities. Whether you have a question, a project, or just want to say hi, I'll try my best to get back to you!
+            </p>
+            
+            <div class="contact-info">
+                <i class="fa-solid fa-envelope"></i> vhemgire@gmail.com </div>
+            
+            <div style="margin-top: 30px;">
+                <a href="https://github.com/Vrushab03" target="_blank" style="color: var(--text-main); margin: 0 15px; font-size: 1.5rem;"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vrushab-hemgire-b1b86328a" target="_blank" style="color: var(--text-main); margin: 0 15px; font-size: 1.5rem;"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            
+            <a href="mailto:vhemgire@gmail.com" class="btn" style="margin-top: 40px;">Say Hello</a> </div>
+    </section>
+
+    <script>
+        // Add a simple scroll effect to the navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.3)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
